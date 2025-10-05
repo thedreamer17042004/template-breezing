@@ -1,0 +1,49 @@
+# ===========================================
+# SITE DATA CONFIGURATION
+# ===========================================
+# This file contains actual data for the website when deployed to platform
+# This data will be used to override default props in widget definitions
+# 
+# STRUCTURE:
+# - site: General website configuration information
+# - pages: Data for specific pages
+# - widgets: Data for global widgets (header, footer)
+#
+# IMPORTANT NOTES:
+# - Default widget data is defined in widget definition files (.ts)
+# - Data in this file will override those default props
+# - When deployed to platform, this file will be used to populate actual data
+# ===========================================
+
+site:
+  # ...
+pages:
+  # ...
+widgets:
+  # ...
+
+# ===========================================
+# IMPORTANT NOTES FOR DEVELOPERS
+# ===========================================
+# 
+# 1. DEFAULT PROPS vs SITE DATA:
+#    - Default props are defined in widget .ts files (e.g., BoilerplateIntro.ts)
+#    - Data in this file will override those default props
+#    - If no data exists in this file, widget will use default props
+#
+# 2. DATA STRUCTURE:
+#    - Each widget can have a 'data' section containing specific data
+#    - Data must match the interface/props defined in the widget
+#    - Use scopedID to reference widgets in pages
+#
+# 3. WHEN DEPLOYING:
+#    - This file will be used by the platform to populate actual data
+#    - Multiple site-data files can exist for different environments
+#    - Data can be overridden from CMS or admin panel
+#
+# 4. BEST PRACTICES:
+#    - Always comment clearly for each section
+#    - Use realistic sample data
+#    - Ensure all required fields have values
+#    - Test thoroughly after changing data
+# ===========================================

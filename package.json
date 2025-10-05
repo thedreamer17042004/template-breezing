@@ -1,0 +1,23 @@
+{
+  "name": "nuxt-app",
+  "type": "module",
+  "private": true,
+  "main": "./nuxt.config.ts",
+  "scripts": {
+    "build": "nuxt build",
+    "prepare": "copyfiles -a --up 2 \"node_modules/@breezingin/breezing-public-v2/**\" .extend",
+    "dev": "nuxt cleanup && npm run prepare && nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@breezingin/breezing-public-v2": "^1.0.5",
+    "nuxt": "^4.0.3"
+  },
+  "devDependencies": {
+    "copyfiles": "^2.4.1",
+    "nodemon": "^3.1.10",
+    "sass-embedded": "^1.93.2"
+  }
+}

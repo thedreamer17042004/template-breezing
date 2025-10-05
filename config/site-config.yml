@@ -1,0 +1,107 @@
+site:
+    title: ''
+    description: ''
+    keywords: null
+    favicon: ''
+    socialImage: ''
+    siteTheme:
+        primaryColor:
+            hexColor: '#082cf3'
+            rgbColor: rgb(37, 99, 235)
+        secondaryColor:
+            hexColor: '#fcfdfe'
+            rgbColor: rgb(96, 165, 250)
+        darkColor:
+            hexColor: '#1E3A8A'
+            rgbColor: rgb(30, 58, 138)
+        lightColor:
+            hexColor: '#F8FAFC'
+            rgbColor: rgb(248, 250, 252)
+        borderColor:
+            hexColor: '#E2E8F0'
+            rgbColor: rgb(226, 232, 240)
+        primaryButton:
+            bgColor: '#1243e4'
+            hoverBgColor: '#ffffff'
+            hoverBorderColor: '#0c42f4'
+        secondaryButton:
+            bgColor: '#60A5FA'
+            hoverBgColor: '#3B82F6'
+            hoverBorderColor: '#2563EB'
+        text:
+            color: '#0e0e0f'
+            fontFamily: Inter, sans-serif
+        titleText:
+            color: '#040404'
+            fontFamily: Inter, sans-serif
+        descText:
+            color: '#475569'
+            fontFamily: Inter, sans-serif
+        detailText:
+            color: '#64748B'
+            fontFamily: Inter, sans-serif
+        blockPadding:
+            unit: 24px
+            unitMd: 30px
+            unitLg: 40px
+        blockMargin:
+            unit: 24px
+            unitMd: 30px
+            unitLg: 40px
+        boxFontSize:
+            unit: 16px
+            unitMd: 18px
+            unitLg: 20px
+        containerWidthLg: 960px
+        containerWidthXl: 1140px
+        containerWidthXxl: 1320px
+    updateTime: 1756154169
+    styleBody: ~~/assets/style.css
+
+pages:
+    -
+        scopedID: 'p-home' # scopedID of page must start with p-
+        name: Home
+        slug: ''
+        type: home
+        headerScopedID: 'w-header'
+        footerScopedID: 'w-footer'
+        widgets:
+            - {scopedID: w-home-intro, type: BoilerplateIntro}
+            - {scopedID: w-home-services, type: BoilerplateOurServices}
+            - {scopedID: w-home-products, type: BoilerplateProductSlider}
+            - {scopedID: w-home-contact, type: BoilerplateContactForm}
+    - 
+        scopedID: 'p-about' # scopedID of page must start with p-
+        name: About 
+        slug: '/about'
+        type: home
+        headerScopedID: 'w-header' 
+        footerScopedID: 'w-footer' 
+        widgets:
+            - {scopedID: w-about-intro, type: BoilerplateAbout}
+            - {scopedID: w-about-team, type: BoilerplateOurTeam}
+    -
+        scopedID: 'p-homev1'
+        name: homev1
+        slug: '/homev1'
+        type: homev1
+        # headerScopedID: 'w-header1'
+        footerScopedID: 'w-footer1'
+        widgets: 
+            - {scopedID: w-home-hero, type: ArtechHero}
+            - {scopedID: w-home-porfolio, type: ArtechPorfolio}
+            - {scopedID: w-home-whatwedo, type: ArtechWhatWeDo}
+            - {scopedID: w-home-partners, type: ArtechPartners}
+            - {scopedID: w-home-feature, type: ArtechFeature}
+            - {scopedID: w-home-contact, type: ArtechContact}
+
+
+widgets: # global widget
+    # -
+    #     scopedID: w-header 
+    #     type: BoilerplateHeader
+    -
+        scopedID: w-footer1 
+        type: ArtechFooter 
+
