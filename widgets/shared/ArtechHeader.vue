@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import IconMenu from '../../../../assets/svg/IconMenu.vue';
-import IconClose from '../../../../assets/svg/IconClose.vue';
-import IconMail from '../../../../assets/svg/IconMail.vue';
-import ArrowUpRightFromCircle from '../../../../assets/svg/ArrowUpRightFromCircle.vue';
+import IconMenu from '../../assets/svg/IconMenu.vue';
+import IconClose from '../../assets/svg/IconClose.vue';
+import IconMail from '../../assets/svg/IconMail.vue';
+import ArrowUpRightFromCircle from '../../assets/svg/ArrowUpRightFromCircle.vue';
 interface MenuItem {
   label: string
   link: string

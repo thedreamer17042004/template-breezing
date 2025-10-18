@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import ArrowSend from '../../../../assets/svg/ArrowSend.vue'
-import Behan from '../../../../assets/svg/Behan.vue'
-import IconMail from '../../../../assets/svg/IconMail.vue'
-import IconMap from '../../../../assets/svg/IconMap.vue'
-import IconMapPin from '../../../../assets/svg/IconMapPin.vue'
-import IconPhone from '../../../../assets/svg/IconPhone.vue'
-import Instagram from '../../../../assets/svg/Instagram.vue'
-import SocialMedia from '../../../../assets/svg/SocialMedia.vue'
-import Twitter from '../../../../assets/svg/Twitter.vue'
+import ArrowSend from '../../assets/svg/ArrowSend.vue'
+import Behan from '../../assets/svg/Behan.vue'
+import IconMail from '../../assets/svg/IconMail.vue'
+import IconMap from '../../assets/svg/IconMap.vue'
+import IconMapPin from '../../assets/svg/IconMapPin.vue'
+import IconPhone from '../../assets/svg/IconPhone.vue'
+import Instagram from '../../assets/svg/Instagram.vue'
+import SocialMedia from '../../assets/svg/SocialMedia.vue'
+import Twitter from '../../assets/svg/Twitter.vue'
 
 interface FooterLink {
   label: string
@@ -25,7 +25,7 @@ interface Props {
   copyrightText?: string
 }
 
-defineProps<Props>()
+const props = defineProps<Props>()
 </script>
 
 <template>

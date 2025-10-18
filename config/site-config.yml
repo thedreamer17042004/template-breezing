@@ -60,34 +60,11 @@ site:
 
 pages:
     -
-        scopedID: 'p-home' # scopedID of page must start with p-
-        name: Home
+        scopedID: 'p-home'
+        name: home
         slug: ''
         type: home
-        headerScopedID: 'w-header'
         footerScopedID: 'w-footer'
-        widgets:
-            - {scopedID: w-home-intro, type: BoilerplateIntro}
-            - {scopedID: w-home-services, type: BoilerplateOurServices}
-            - {scopedID: w-home-products, type: BoilerplateProductSlider}
-            - {scopedID: w-home-contact, type: BoilerplateContactForm}
-    - 
-        scopedID: 'p-about' # scopedID of page must start with p-
-        name: About 
-        slug: '/about'
-        type: home
-        headerScopedID: 'w-header' 
-        footerScopedID: 'w-footer' 
-        widgets:
-            - {scopedID: w-about-intro, type: BoilerplateAbout}
-            - {scopedID: w-about-team, type: BoilerplateOurTeam}
-    -
-        scopedID: 'p-homev1'
-        name: homev1
-        slug: '/homev1'
-        type: homev1
-        # headerScopedID: 'w-header1'
-        footerScopedID: 'w-footer1'
         widgets: 
             - {scopedID: w-home-hero, type: ArtechHero}
             - {scopedID: w-home-porfolio, type: ArtechPorfolio}
@@ -102,6 +79,6 @@ widgets: # global widget
     #     scopedID: w-header 
     #     type: BoilerplateHeader
     -
-        scopedID: w-footer1 
+        scopedID: w-footer
         type: ArtechFooter 
 

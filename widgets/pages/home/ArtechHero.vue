@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import ArtechHeader from './shared1/ArtechHeader.vue'
+import ArtechHeader from '../../shared/ArtechHeader.vue'
 import ArrowUpRightFromCircle from '../../../assets/svg/ArrowUpRightFromCircle.vue';
 
 interface Props {
